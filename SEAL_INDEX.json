@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e462-alpha-ledger-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/",
+   "decision_id": "fd_cfa323453d334cd199c175a7",
+   "ip_flagged": 0,
+   "merkle_root": "a84582dc110b641fa1e845ad048f2cd5b5f7416fae5b2c93404b805ac9d19908",
+   "seal_label": "OMEGA-000000781",
+   "seal_number": 781,
+   "sealed_at": "2026-11-28T14:55:23Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_abp_offline.py: exit 0 \u00b7 ABP auditor: PASS (0 failures)"
+  }
+ }
+}

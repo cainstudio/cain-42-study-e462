@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e462-alpha-ledger-2026-11-28",
+  "seal": "OMEGA-000000781",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T14:55:23Z",
+  "sealed_merkle_root": "a84582dc110b641fa1e845ad048f2cd5b5f7416fae5b2c93404b805ac9d19908",
+  "root_matches": true,
+  "study_verdict": "GOVERNED_ALPHA_LEDGER_SUPPORTED"
+ }
+]
